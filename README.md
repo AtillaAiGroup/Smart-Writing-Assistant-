@@ -1,20 +1,39 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Nevisa AI
+### Smart Writing Assistant | دستیار هوشمند نوشتن
 
-# Run and deploy your AI Studio app
+**Nevisa AI** is an AI-powered writing assistant designed to help users write
+**clearer, more accurate, and more professional texts** in Persian and English.
 
-This contains everything you need to run your app locally.
+The platform focuses on grammar correction, spelling detection, and intelligent
+sentence suggestions, with special attention to Persian language structure.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1djMXaN2c0oxMJYfF6HvMl-pmC_IpORgA
+---
 
-## Run Locally
+## ✨ Features
 
-**Prerequisites:**  Node.js
+- ✍️ Grammar and spelling correction (Persian & English)
+- 🧠 Intelligent sentence completion and suggestions
+- 🌍 Multilingual support
+- ⚡ Fast processing powered by Google AI
+- 🔐 Secure and privacy-first text handling
+- 🖥️ Clean and minimal user interface
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 🛠️ Use Cases
+
+- Academic writing
+- Content creation
+- Professional emails and documents
+- Social media captions
+- Daily writing assistance
+
+---
+
+## 🚀 Getting Started
+
+### 📦 Installation
+
+```bash
+git clone https://github.com/your-username/nevisa-ai.git
+cd nevisa-ai
