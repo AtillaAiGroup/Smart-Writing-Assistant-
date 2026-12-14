@@ -21,6 +21,10 @@ optimized for Persian, fluent in English.**
 
 </div>
 
+![Nevisa AI overview — Persian-first explained corrections and tone suggestions](docs/assets/overview.svg)
+
+![Nevisa architecture — typed corrections and suggestions from one service layer](docs/assets/architecture.svg)
+
 ## Why Nevisa
 
 Most writing assistants treat Persian as an afterthought: broken ZWNJ handling, wrong verb
